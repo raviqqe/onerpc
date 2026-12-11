@@ -17,7 +17,7 @@ workflows:
         - 'actions/setup-node@v6.3.0'
         - 'aws-actions/configure-aws-credentials@v6.3.2'
         - 'pnpm/action-setup@v5.0.0'
-        - 'raviqqe/pnpm-publish@v1.1.1'
+        - 'raviqqe/pnpm-publish@v1.1.2'
     '.github/workflows/security.yaml':
         - 'actions/checkout@v7.0.1'
         - 'github/codeql-action@v4.39.5'
@@ -105,9 +105,9 @@ dependencies:
         repo_id: 629874716
         uses:
             - 'lycheeverse/lychee-action@8646ba30535128ac92d33dfc9133794bfdd9b411'
-    'raviqqe/pnpm-publish@v1.1.1':
-        ref: 'v1.1.1'
-        commit: 'sha1-262762b20f7cc628f275252c0dbe73f3919c0f16'
+    'raviqqe/pnpm-publish@v1.1.2':
+        ref: 'v1.1.2'
+        commit: 'sha1-d3bd42881068b568d392a7d3bc205c594bd5aea8'
         owner_id: 9584358
         repo_id: 1043452112
     'streetsidesoftware/cspell-action@v9.3.0':
