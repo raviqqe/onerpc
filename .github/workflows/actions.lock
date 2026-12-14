@@ -27,7 +27,7 @@ workflows:
         - 'codecov/codecov-action@v7.1.1'
         - 'pnpm/action-setup@v5.0.0'
         - 'raviqqe/markdown-link-check@v1.0.5'
-        - 'streetsidesoftware/cspell-action@v9.3.0'
+        - 'streetsidesoftware/cspell-action@v10.0.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -110,8 +110,8 @@ dependencies:
         commit: 'sha1-d3bd42881068b568d392a7d3bc205c594bd5aea8'
         owner_id: 9584358
         repo_id: 1043452112
-    'streetsidesoftware/cspell-action@v9.3.0':
-        ref: 'v9.3.0'
-        commit: 'sha1-6775881c37fa4d293f36b318316d59d03c839b39'
+    'streetsidesoftware/cspell-action@v10.0.0':
+        ref: 'v10.0.0'
+        commit: 'sha1-8b9cb07fd664a567beafb195df6be8dd0e0aa510'
         owner_id: 50543896
         repo_id: 243818802
