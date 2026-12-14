@@ -45,7 +45,7 @@
   "devDependencies": {
     "@raviqqe/tsconfig": "^3.0.5",
     "@rslib/core": "^1.1.2",
-    "@types/aws-lambda": "^8.10.164",
+    "@types/aws-lambda": "^8.10.165",
     "@vitest/coverage-v8": "^5.1.2",
     "typescript": "^7.0.2",
     "valibot": "^1.6.0",
