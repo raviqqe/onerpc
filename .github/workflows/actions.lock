@@ -15,7 +15,7 @@ workflows:
     '.github/workflows/release.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v6.3.0'
-        - 'aws-actions/configure-aws-credentials@v6.3.2'
+        - 'aws-actions/configure-aws-credentials@v6.3.3'
         - 'pnpm/action-setup@v5.0.0'
         - 'raviqqe/pnpm-publish@v1.1.2'
     '.github/workflows/security.yaml':
@@ -71,9 +71,9 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
-    'aws-actions/configure-aws-credentials@v6.3.2':
-        ref: 'v6.3.2'
-        commit: 'sha1-dc15517bef6b1d2dbba9c6871a971c61ecfbc08e'
+    'aws-actions/configure-aws-credentials@v6.3.3':
+        ref: 'v6.3.3'
+        commit: 'sha1-789683517d297d8e6dae7a179e3ab5483a61a739'
         owner_id: 57468012
         repo_id: 220391287
     'codecov/codecov-action@v7.1.1':
