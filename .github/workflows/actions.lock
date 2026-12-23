@@ -18,9 +18,6 @@ workflows:
         - 'aws-actions/configure-aws-credentials@v6.3.3'
         - 'pnpm/action-setup@v5.0.0'
         - 'raviqqe/pnpm-publish@v1.1.2'
-    '.github/workflows/security.yaml':
-        - 'actions/checkout@v7.0.1'
-        - 'github/codeql-action@v4.39.7'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v6.3.0'
@@ -83,11 +80,6 @@ dependencies:
         repo_id: 200299178
         uses:
             - 'actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd'
-    'github/codeql-action@v4.39.7':
-        ref: 'v4.39.7'
-        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
-        owner_id: 9919
-        repo_id: 259445878
     'pnpm/action-setup@v5.0.0':
         ref: 'v5.0.0'
         commit: 'sha1-fc06bc1257f339d1d5d8b3a19a8cae5388b55320'
