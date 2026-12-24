@@ -23,7 +23,7 @@ workflows:
         - 'actions/setup-node@v6.3.0'
         - 'codecov/codecov-action@v7.1.1'
         - 'pnpm/action-setup@v5.0.0'
-        - 'raviqqe/muffy@v0.5.12'
+        - 'raviqqe/muffy@v0.5.13'
         - 'streetsidesoftware/cspell-action@v10.0.0'
 dependencies:
     'actions/cache@v6.1.0':
@@ -90,9 +90,9 @@ dependencies:
         commit: 'sha1-98e3adf041d4f3c53ef592fe72a92ca692f22944'
         owner_id: 9584358
         repo_id: 542355634
-    'raviqqe/muffy@v0.5.12':
-        ref: 'v0.5.12'
-        commit: 'sha1-fd5d831655a595eeae114a9178e8f04af4bd286a'
+    'raviqqe/muffy@v0.5.13':
+        ref: 'v0.5.13'
+        commit: 'sha1-0649d3053c06874e3560ccf128732d4fc629aeff'
         owner_id: 9584358
         repo_id: 972941557
         uses:
