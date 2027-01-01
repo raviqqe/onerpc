@@ -198,8 +198,8 @@ importers:
   examples/aws:
     dependencies:
       aws-cdk-lib:
-        specifier: ^2.279.0
-        version: 2.279.0(constructs@10.8.1)
+        specifier: ^2.280.0
+        version: 2.280.0(constructs@10.8.1)
       constructs:
         specifier: ^10.0.0
         version: 10.8.1
@@ -274,9 +274,9 @@ packages:
   '@aws-cdk/asset-node-proxy-agent-v6@2.1.3':
     resolution: {integrity: sha512-98We1QWfin9vtuuQtNFhIIAEWb8CreyYTAP0Vn8HqSBoNiFJM9nZgifJeQawT9Wq0NX1HCNFlxCyTccIrK1PSA==}
 
-  '@aws-cdk/cloud-assembly-schema@55.7.0':
-    resolution: {integrity: sha512-sgGkFDggs9mKQgUrpnMgCDq/suZ6mVpT1925rpemR1M8wempVtVtbT6WeEWsS15jZoxKY9a9xqSQbyG+BdT5aA==}
-    engines: {node: '>= 18.0.0'}
+  '@aws-cdk/cloud-assembly-schema@56.3.0':
+    resolution: {integrity: sha512-iHnNF1e3RYCkGRoxyaTtiWf93YZpICgOikOMQqqHrqgDVdL8G75Fne//U0wiqC32lxUxCmyyDSXWAycb2FtnGg==}
+    engines: {node: '>= 22.0.0'}
     bundledDependencies:
       - jsonschema
       - semver
@@ -1080,8 +1080,8 @@ packages:
   ast-v8-to-istanbul@1.0.8:
     resolution: {integrity: sha512-lPdpagk13ANXV+HClJEpCZM7kUsl5XcvgqKzZhaj6Ve1ZFICcY2sGhAN1n1vT0tML6EclT7bfVgTxqL57Gkpow==}
 
-  aws-cdk-lib@2.279.0:
-    resolution: {integrity: sha512-beYzen9rzw7GAtLypYJAC3jEGlH9jLtI0bx/dHt2EP74nZhvd3dJGSsUGSfxYRPzMo1ZngxMQKQEd/7/opUDNg==}
+  aws-cdk-lib@2.280.0:
+    resolution: {integrity: sha512-FYwqoJNjjRm3s9NWFauF0AtbDKzhR540waQCAP7V8nxIsKeVIOZt8DY0bNbIlysqVoJTZON/VKzLjeIkkzDaVg==}
     engines: {node: '>= 20.0.0'}
     peerDependencies:
       constructs: ^10.5.0
@@ -1405,7 +1405,7 @@ snapshots:
 
   '@aws-cdk/asset-node-proxy-agent-v6@2.1.3': {}
 
-  '@aws-cdk/cloud-assembly-schema@55.7.0': {}
+  '@aws-cdk/cloud-assembly-schema@56.3.0': {}
 
   '@babel/helper-string-parser@7.29.7': {}
 
@@ -1933,11 +1933,11 @@ snapshots:
       estree-walker: 3.0.3
       js-tokens: 10.0.0
 
-  aws-cdk-lib@2.279.0(constructs@10.8.1):
+  aws-cdk-lib@2.280.0(constructs@10.8.1):
     dependencies:
       '@aws-cdk/asset-awscli-v1': 2.2.298
       '@aws-cdk/asset-node-proxy-agent-v6': 2.1.3
-      '@aws-cdk/cloud-assembly-schema': 55.7.0
+      '@aws-cdk/cloud-assembly-schema': 56.3.0
       constructs: 10.8.1
 
   aws-cdk@2.1152.0: {}
