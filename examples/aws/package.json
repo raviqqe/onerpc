@@ -8,7 +8,7 @@
     "test": "cdk synth && vitest"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.279.0",
+    "aws-cdk-lib": "^2.280.0",
     "constructs": "^10.0.0",
     "es-toolkit": "^1.54.0",
     "onerpc": "workspace:*",
